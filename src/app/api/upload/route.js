@@ -2,6 +2,8 @@ import { createClient } from '@/lib/supabaseServer'
 import { supabaseAdmin } from '@/lib/supabaseAdmin'
 import { NextResponse } from 'next/server'
 
+export const dynamic = 'force-dynamic'
+
 export async function POST(request) {
   const supabase = createClient()
   const { data: { session } } = await supabase.auth.getSession()
